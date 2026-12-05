@@ -58,7 +58,6 @@ data_loader = DataLoader()
 # 📋 DATA MODELS
 # ==========================================
 
-class LoadSourceRequest(Base
 class LoadSourceRequest(BaseModel):
     source: str = Field(..., description="ลิงก์/ที่อยู่ไฟล์/ข้อความ")
     source_type: Optional[str] = Field(None, description="web/file/api/code/text — ปล่อยว่างให้ตรวจสอบอัตโนมัติ")
